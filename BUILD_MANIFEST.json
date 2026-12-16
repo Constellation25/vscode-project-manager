@@ -1,0 +1,11 @@
+{
+  "node": "vscode-project-manager",
+  "repo": "Constellation25/vscode-project-manager",
+  "docker": "Dockerfile",
+  "vercel": "vercel.json",
+  "notebook": "notebooks/vscode-project-manager_aios.ipynb",
+  "canvas": "canvas.html",
+  "sponsorship": "sponsorship.html",
+  "files": 83,
+  "ts": "2026-12-16T12:58:17Z"
+}
